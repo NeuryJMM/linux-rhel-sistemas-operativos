@@ -53,6 +53,7 @@ Cada práctica se documenta con los comandos utilizados, capturas de la terminal
 | 22 | [Docker y servidor web Nginx en un contenedor](./22-docker-nginx) | Instalación de Docker Engine desde el repositorio oficial y despliegue de Nginx con un volumen montado. |
 | 23 | [Administración de contenedores con Portainer](./23-docker-portainer) | Portainer CE sobre Docker, conexión de un entorno mediante el agente y control gráfico de contenedores. |
 | 24 | [Despliegue de WordPress con Docker Compose](./24-docker-compose-wordpress) | WordPress y MySQL definidos en un archivo docker-compose.yml, con volúmenes persistentes y red interna. |
+| 25 | [Administración web de RHEL con Webmin](./25-webmin-web-administration) | Instalación de Webmin y gestión de usuarios, servicios, red, archivos, paquetes y procesos desde el navegador. |
 
 ---
 
@@ -86,6 +87,7 @@ Los siguientes enlaces permiten acceder directamente a las demostraciones en vid
 | 22 · Docker y servidor web Nginx en un contenedor | [Ver en YouTube](https://www.youtube.com/watch?v=u8yiPQjEThI) |
 | 23 · Administración de contenedores con Portainer | [Ver en YouTube](https://www.youtube.com/watch?v=k6j5S9PXwLk) |
 | 24 · Despliegue de WordPress con Docker Compose | [Ver en YouTube](https://www.youtube.com/watch?v=Pe-R_S0-n98) |
+| 25 · Administración web de RHEL con Webmin | [Ver en YouTube](https://www.youtube.com/watch?v=MzA-sE3CvR0) |
 
 Las demostraciones de las prácticas 06 y las demás se agregarán cuando estén disponibles, para las demás demostraciones, se pueden encontrar en la sección correspondiente de este repositorio, debido a que son más de 30 videos.
 
@@ -132,6 +134,7 @@ linux-rhel-sistemas-operativos/
 ├── 22-docker-nginx/
 ├── 23-docker-portainer/
 ├── 24-docker-compose-wordpress/
+├── 25-webmin-web-administration/
 ├── LICENSE
 └── README.md
 ```
