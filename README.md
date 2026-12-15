@@ -57,6 +57,7 @@ Cada práctica se documenta con los comandos utilizados, capturas de la terminal
 | 26 | [Terraform: VM en DigitalOcean](./26-terraform-digitalocean-droplet) | Infraestructura como código con Terraform: despliegue de un Droplet en DigitalOcean desde un servidor RHEL. |
 | 27 | [Ansible como controlador de clientes Linux y Windows](./27-ansible-controller-windows-linux) | Ansible en RHEL con inventario para un cliente Linux (SSH) y uno Windows (WinRM), y prueba con ping y win_ping. |
 | 28 | [Comandos ad-hoc con Ansible](./28-ansible-adhoc-commands) | Reinicio de un cliente Linux y copia de un archivo en Windows con comandos ad-hoc de Ansible. |
+| 29 | [Playbooks de Ansible: Notepad++ y NGINX](./29-ansible-playbooks) | Playbooks YAML para instalar Notepad++ en Windows y NGINX en Linux desde el nodo de control. |
 
 ---
 
@@ -94,6 +95,7 @@ Los siguientes enlaces permiten acceder directamente a las demostraciones en vid
 | 26 · Terraform: VM en DigitalOcean | [Ver en YouTube](https://www.youtube.com/watch?v=56nIlibxI9o&list=PLIJEt4hLYnOUtlnO_OsQ_hoxLPtBdWPQE&index=4) |
 | 27 · Ansible como controlador de clientes Linux y Windows | [Ver en YouTube](https://www.youtube.com/watch?v=sSmjboHNG0A&list=PLIJEt4hLYnOUtlnO_OsQ_hoxLPtBdWPQE&index=3) |
 | 28 · Comandos ad-hoc con Ansible | [Ver en YouTube](https://www.youtube.com/watch?v=V8wAL_OCT8A&list=PLIJEt4hLYnOUtlnO_OsQ_hoxLPtBdWPQE&index=2) |
+| 29 · Playbooks de Ansible: Notepad++ y NGINX | [Ver en YouTube](https://www.youtube.com/watch?v=KhOo9YQ8RZ0&list=PLIJEt4hLYnOUtlnO_OsQ_hoxLPtBdWPQE) |
 
 Las demostraciones de las prácticas 06 y las demás se agregarán cuando estén disponibles, para las demás demostraciones, se pueden encontrar en la sección correspondiente de este repositorio, debido a que son más de 30 videos.
 
@@ -144,6 +146,7 @@ linux-rhel-sistemas-operativos/
 ├── 26-terraform-digitalocean-droplet/
 ├── 27-ansible-controller-windows-linux/
 ├── 28-ansible-adhoc-commands/
+├── 29-ansible-playbooks/
 ├── LICENSE
 └── README.md
 ```
