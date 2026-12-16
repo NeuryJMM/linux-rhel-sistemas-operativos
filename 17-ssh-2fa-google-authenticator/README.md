@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 18 · Autenticación de dos factores (2FA) en SSH con Google Authenticator
+# 17 · Autenticación de dos factores (2FA) en SSH con Google Authenticator
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![PAM](https://img.shields.io/badge/PAM-Google%20Authenticator-f472b6?style=flat-square)
