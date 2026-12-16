@@ -234,7 +234,7 @@ ssh root@DIRECCION_IP
 Como la llave pública se registró y se indicó en `ssh_keys`, la conexión se establece **sin contraseña**.
 
 > [!NOTE]
-> Los Droplets se crean con acceso por SSH como `root`. En un servidor expuesto a Internet conviene crear un usuario sin privilegios y deshabilitar el acceso directo de `root`, como se hizo en la [práctica 07](../07-ssh-password-firewall-hardening).
+> Los Droplets se crean con acceso por SSH como `root`. En un servidor expuesto a Internet conviene crear un usuario sin privilegios y deshabilitar el acceso directo de `root`, como se hizo en la [práctica 06](../06-ssh-password-firewall-hardening).
 
 ---
 
