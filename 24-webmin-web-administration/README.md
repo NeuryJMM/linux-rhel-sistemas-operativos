@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 25 · Administración web de RHEL con Webmin
+# 24 · Administración web de RHEL con Webmin
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Webmin](https://img.shields.io/badge/Webmin-Administraci%C3%B3n%20Web-f472b6?style=flat-square)
