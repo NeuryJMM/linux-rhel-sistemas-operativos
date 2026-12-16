@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 28 · Comandos ad-hoc con Ansible
+# 27 · Comandos ad-hoc con Ansible
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-Ad--hoc-f472b6?style=flat-square&logo=ansible&logoColor=white)
