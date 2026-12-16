@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 10 · Menú GRUB2 y recuperación de la contraseña de root
+# 09 · Menú GRUB2 y recuperación de la contraseña de root
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![GRUB2](https://img.shields.io/badge/GRUB2-Gestor%20de%20arranque-f472b6?style=flat-square)
