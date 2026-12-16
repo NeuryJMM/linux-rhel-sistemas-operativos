@@ -18,7 +18,7 @@ Desplegar una aplicación de varios contenedores (aplicación web y base de dato
 | Elemento | Valor |
 |---|---|
 | Distribución | RHEL (Red Hat Enterprise Linux) |
-| Requisito previo | Docker Engine instalado ([práctica 22](../22-docker-nginx)) |
+| Requisito previo | Docker Engine instalado ([práctica 21](../21-docker-nginx)) |
 | Herramienta | Docker Compose v2.27.0 |
 | Directorio del proyecto | `~/wordpress-compose` |
 | Contenedores | `wordpress_db` (MySQL 5.7) y `wordpress_app` (WordPress) |
@@ -181,7 +181,7 @@ La primera vez, WordPress muestra normalmente su **asistente de instalación**, 
 > `localhost` solo funciona desde el mismo equipo que ejecuta Docker. Desde otra máquina, se usa la IP del servidor (`http://<IP-del-servidor>:8888`) y hay que permitir el puerto en el firewall: `sudo firewall-cmd --permanent --add-port=8888/tcp` seguido de `sudo firewall-cmd --reload`.
 
 > [!WARNING]
-> **El puerto 8888 ya se usó en la [práctica 22](../22-docker-nginx)** para el contenedor de Nginx. Si ese contenedor sigue en ejecución, el despliegue falla con un error de puerto ya asignado. En la [práctica 23](../23-docker-portainer) ese contenedor se detiene desde Portainer, lo que libera el puerto. Si no se detuvo, hay que hacerlo (`sudo docker stop <nombre>`) o cambiar el puerto de WordPress en `docker-compose.yml`, por ejemplo a `"8080:80"`.
+> **El puerto 8888 ya se usó en la [práctica 21](../21-docker-nginx)** para el contenedor de Nginx. Si ese contenedor sigue en ejecución, el despliegue falla con un error de puerto ya asignado. En la [práctica 22](../22-docker-portainer) ese contenedor se detiene desde Portainer, lo que libera el puerto. Si no se detuvo, hay que hacerlo (`sudo docker stop <nombre>`) o cambiar el puerto de WordPress en `docker-compose.yml`, por ejemplo a `"8080:80"`.
 
 > [!NOTE]
 > El sitio funciona sobre **HTTP**, sin cifrado: el usuario y la contraseña del administrador viajan en claro por la red. Es aceptable en un laboratorio local; en un sitio real se coloca delante un proxy inverso con HTTPS.
