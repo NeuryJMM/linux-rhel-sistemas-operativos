@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 19 · Compartir archivos entre Linux con NFS
+# 18 · Compartir archivos entre Linux con NFS
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![NFS](https://img.shields.io/badge/NFS-Network%20File%20System-f472b6?style=flat-square)
