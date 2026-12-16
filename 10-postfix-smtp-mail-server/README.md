@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 06 · Servidor de correo SMTP con Postfix
+# 10 · Servidor de correo SMTP con Postfix
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Postfix](https://img.shields.io/badge/Postfix-SMTP-f472b6?style=flat-square)
