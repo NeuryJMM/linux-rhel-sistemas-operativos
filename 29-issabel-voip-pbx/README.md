@@ -61,7 +61,7 @@ En el panel de DigitalOcean, se crea un nuevo **Droplet** con estas opciones:
 Una vez creado, se anota la **dirección IP pública** del Droplet.
 
 > [!TIP]
-> La autenticación por **clave SSH** es preferible a la contraseña de `root`: un servidor público recibe intentos de acceso por SSH constantemente. La [práctica 26](../26-terraform-digitalocean-droplet) muestra cómo crear Droplets con **Terraform**, en vez de hacerlo a mano desde el panel.
+> La autenticación por **clave SSH** es preferible a la contraseña de `root`: un servidor público recibe intentos de acceso por SSH constantemente. La [práctica 25](../25-terraform-digitalocean-droplet) muestra cómo crear Droplets con **Terraform**, en vez de hacerlo a mano desde el panel.
 
 ---
 
