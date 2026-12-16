@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 20 · Servidor de archivos compatible con Windows usando Samba
+# 19 · Servidor de archivos compatible con Windows usando Samba
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Samba](https://img.shields.io/badge/Samba-SMB%2FCIFS-f472b6?style=flat-square)
