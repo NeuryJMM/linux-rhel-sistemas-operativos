@@ -10,7 +10,7 @@
 Creación y ejecución de dos **playbooks** de Ansible desde el nodo de control: uno que descarga e instala **Notepad++** en el cliente Windows, y otro que instala y activa **NGINX** en el cliente Linux.
 
 > [!NOTE]
-> **Playbook frente a comando ad-hoc.** En la [práctica 28](../28-ansible-adhoc-commands) cada acción era una orden de una línea. Un **playbook** es un archivo **YAML** que agrupa varias tareas ordenadas para un conjunto de equipos. Se puede guardar, versionar, revisar y volver a ejecutar, y describe el **estado deseado** del sistema, no una lista de acciones sueltas.
+> **Playbook frente a comando ad-hoc.** En la [práctica 27](../27-ansible-adhoc-commands) cada acción era una orden de una línea. Un **playbook** es un archivo **YAML** que agrupa varias tareas ordenadas para un conjunto de equipos. Se puede guardar, versionar, revisar y volver a ejecutar, y describe el **estado deseado** del sistema, no una lista de acciones sueltas.
 
 ## Objetivo
 
@@ -21,7 +21,7 @@ Automatizar la instalación de software en dos sistemas operativos distintos con
 | Elemento | Valor |
 |---|---|
 | Nodo de control | Servidor RHEL con Ansible |
-| Requisito previo | Inventario con los grupos `linux` y `win` y conectividad probada ([práctica 27](../27-ansible-controller-windows-linux)) |
+| Requisito previo | Inventario con los grupos `linux` y `win` y conectividad probada ([práctica 26](../26-ansible-controller-windows-linux)) |
 | Cliente Windows | Grupo `win` (Windows 10) |
 | Cliente Linux | Grupo `linux` (VM en DigitalOcean) |
 | Archivos | `install_notepadpp.yml` e `install_nginx.yml` |
@@ -174,7 +174,7 @@ sudo systemctl status nginx
 El servicio debe aparecer como `active (running)`. También se puede comprobar desde un navegador, visitando la IP de la VM Linux, donde se muestra la página por defecto de NGINX.
 
 > [!IMPORTANT]
-> **El módulo `dnf` solo existe en distribuciones de la familia Red Hat** (RHEL, Rocky, AlmaLinux, Fedora). Si el cliente Linux es **Ubuntu o Debian**, como el Droplet de la [práctica 26](../26-terraform-digitalocean-droplet) (`ubuntu-22-04-x64`), la tarea falla porque el equipo no tiene `dnf`. En ese caso se usa el módulo `apt`, o el módulo genérico `package`, que elige el gestor adecuado en cada sistema:
+> **El módulo `dnf` solo existe en distribuciones de la familia Red Hat** (RHEL, Rocky, AlmaLinux, Fedora). Si el cliente Linux es **Ubuntu o Debian**, como el Droplet de la [práctica 25](../25-terraform-digitalocean-droplet) (`ubuntu-22-04-x64`), la tarea falla porque el equipo no tiene `dnf`. En ese caso se usa el módulo `apt`, o el módulo genérico `package`, que elige el gestor adecuado en cada sistema:
 >
 > ```yaml
 >     - name: Instalar nginx
@@ -232,14 +232,14 @@ Esta práctica cuenta con una demostración en video donde se muestra el proceso
 | Problema | Causa probable | Solución |
 |---|---|---|
 | `ERROR! We were unable to read ... as YAML` | Error de sangría, o tabuladores en vez de espacios | Revisar la línea indicada; usar solo espacios, dos por nivel |
-| `UNREACHABLE` al ejecutar | Falla la conexión con el cliente | Repetir `ansible <grupo> -m ping` / `win_ping` ([práctica 27](../27-ansible-controller-windows-linux)) |
+| `UNREACHABLE` al ejecutar | Falla la conexión con el cliente | Repetir `ansible <grupo> -m ping` / `win_ping` ([práctica 26](../26-ansible-controller-windows-linux)) |
 | `win_get_url` falla con error de conexión o TLS | El Windows no tiene Internet, o un proxy/firewall bloquea GitHub | Comprobar la conectividad del cliente y la URL en un navegador |
 | `win_get_url` falla con *path not found* | La carpeta de destino no existe (por ejemplo, el perfil `ansible` aún no inició sesión) | Iniciar sesión una vez con ese usuario, o usar una carpeta que exista, como `C:\Windows\Temp` |
 | El instalador de Notepad++ se ejecuta en cada ejecución | Falta `product_id` o `creates_path` | Agregar `creates_path`, como se muestra en la Parte A |
 | `win_package` falla con código de retorno distinto de 0 | El instalador devolvió un error | Revisar el mensaje (`rc` y `stderr`); comprobar que `/S` sea la opción correcta de ese instalador |
 | El módulo `dnf` falla con *No package manager found* o *dnf not found* | El cliente Linux no es de la familia Red Hat | Usar `apt` o `package` |
 | `nginx` se instala, pero la página no carga | Servicio detenido, o el puerto 80 bloqueado | `systemctl status nginx` y revisar el firewall del equipo y de la nube |
-| `Missing sudo password` | El usuario `ansible` no tiene `sudo` sin contraseña | Revisar `/etc/sudoers.d/ansible` ([práctica 27](../27-ansible-controller-windows-linux)) |
+| `Missing sudo password` | El usuario `ansible` no tiene `sudo` sin contraseña | Revisar `/etc/sudoers.d/ansible` ([práctica 26](../26-ansible-controller-windows-linux)) |
 
 ---
 
