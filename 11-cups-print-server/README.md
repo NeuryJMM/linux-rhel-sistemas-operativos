@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 07 · Servidor de impresión CUPS compartido con Windows
+# 11 · Servidor de impresión CUPS compartido con Windows
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![CUPS](https://img.shields.io/badge/CUPS-Print%20Server-f472b6?style=flat-square)
