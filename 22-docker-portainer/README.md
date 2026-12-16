@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 23 · Administración de contenedores con Portainer
+# 22 · Administración de contenedores con Portainer
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Contenedores-f472b6?style=flat-square&logo=docker&logoColor=white)
