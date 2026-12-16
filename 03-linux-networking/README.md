@@ -427,7 +427,7 @@ touch monterito{1..50}.txt
 ![Sincronización automática confirmada](images/e02-sincronizacion-automatica.jpg)
 
 > [!NOTE]
-> Esta prueba combina dos prácticas de este repositorio: la automatización de tareas con `cron` ([práctica 09](../08-task-scheduling-cron-at)) y la sincronización remota con `rsync`. Es un ejemplo realista de cómo se automatizan los respaldos incrementales entre servidores en un entorno de producción.
+> Esta prueba combina dos prácticas de este repositorio: la automatización de tareas con `cron` ([práctica 08](../08-task-scheduling-cron-at)) y la sincronización remota con `rsync`. Es un ejemplo realista de cómo se automatizan los respaldos incrementales entre servidores en un entorno de producción.
 
 ---
 
