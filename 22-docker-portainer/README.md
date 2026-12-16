@@ -7,7 +7,7 @@
 ![Portainer](https://img.shields.io/badge/Portainer-CE-60a5fa?style=flat-square)
 ![Estado](https://img.shields.io/badge/Estado-Completado-34d399?style=flat-square)
 
-Instalación de **Portainer CE**, una interfaz web para administrar Docker, ejecutada como un contenedor más. Se conecta un entorno de Docker mediante el **agente de Portainer** y se detiene desde la interfaz el contenedor de Nginx creado en la [práctica 22](../22-docker-nginx).
+Instalación de **Portainer CE**, una interfaz web para administrar Docker, ejecutada como un contenedor más. Se conecta un entorno de Docker mediante el **agente de Portainer** y se detiene desde la interfaz el contenedor de Nginx creado en la [práctica 21](../21-docker-nginx).
 
 ## Objetivo
 
@@ -18,7 +18,7 @@ Administrar contenedores de forma gráfica en lugar de por línea de comandos: i
 | Elemento | Valor |
 |---|---|
 | Distribución | RHEL (Red Hat Enterprise Linux) |
-| Requisito previo | Docker Engine instalado ([práctica 22](../22-docker-nginx)) |
+| Requisito previo | Docker Engine instalado ([práctica 21](../21-docker-nginx)) |
 | Imagen | `portainer/portainer-ce:lts` |
 | Interfaz web | `https://127.0.0.1:9443` |
 | Puerto del agente | `9001` |
