@@ -163,7 +163,7 @@ Esta práctica cuenta con una demostración en video donde se muestra el proceso
 | No se puede acceder desde otro equipo | El firewall bloquea el puerto 9443 | `sudo firewall-cmd --permanent --add-port=9443/tcp` y `sudo firewall-cmd --reload` |
 | El entorno no conecta ("Connect" falla) | La dirección del agente es incorrecta, o el puerto 9001 está bloqueado | Revisar `IP:9001`, comprobar que `portainer_agent` esté activo con `docker ps` y permitir `9001/tcp` en el firewall |
 | El contenedor de Portainer arranca y se detiene | Falta acceso al socket de Docker, por ejemplo por SELinux | Revisar `docker logs portainer` y `ausearch -m avc -ts recent` |
-| No aparece el contenedor Nginx | Se eliminó o nunca se creó | Volver a crearlo con el comando de la [práctica 22](../22-docker-nginx) |
+| No aparece el contenedor Nginx | Se eliminó o nunca se creó | Volver a crearlo con el comando de la [práctica 21](../21-docker-nginx) |
 
 ---
 
