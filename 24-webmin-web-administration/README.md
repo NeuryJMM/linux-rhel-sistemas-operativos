@@ -27,7 +27,7 @@ Administrar un servidor RHEL desde el navegador en lugar de la línea de comando
 | Servicio | `webmin` |
 
 > [!WARNING]
-> **Webmin se ejecuta con privilegios de `root` y expone casi toda la administración del servidor por la red.** Quien consiga entrar a su panel controla el sistema. Por eso conviene protegerlo: contraseña robusta, acceso limitado por firewall a las IP de administración (no abrir el `10000` a Internet), certificado HTTPS válido en producción y, si es posible, autenticación en dos factores (Webmin incluye soporte propio, y la [práctica 18](../18-ssh-2fa-google-authenticator) explica el concepto aplicado a SSH).
+> **Webmin se ejecuta con privilegios de `root` y expone casi toda la administración del servidor por la red.** Quien consiga entrar a su panel controla el sistema. Por eso conviene protegerlo: contraseña robusta, acceso limitado por firewall a las IP de administración (no abrir el `10000` a Internet), certificado HTTPS válido en producción y, si es posible, autenticación en dos factores (Webmin incluye soporte propio, y la [práctica 17](../17-ssh-2fa-google-authenticator) explica el concepto aplicado a SSH).
 
 ## Índice
 
