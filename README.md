@@ -20,7 +20,7 @@ El contenido cubre la administración completa de un sistema Linux: gestión de 
 
 Cada práctica se documenta con los comandos utilizados, capturas de la terminal como evidencia y una explicación de lo realizado.
 
-**Estado del proyecto: en progreso.** Las prácticas se van agregando a medida que se completan y documentan.
+**Estado del proyecto: Completado.**
 
 ---
 
