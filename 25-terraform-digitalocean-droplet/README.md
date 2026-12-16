@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 26 · Infraestructura como código: una VM en DigitalOcean con Terraform
+# 25 · Infraestructura como código: una VM en DigitalOcean con Terraform
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-f472b6?style=flat-square&logo=terraform&logoColor=white)
