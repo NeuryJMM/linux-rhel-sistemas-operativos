@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 22 · Instalación de Docker y despliegue de un servidor web con Nginx
+# 21 · Instalación de Docker y despliegue de un servidor web con Nginx
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Engine-f472b6?style=flat-square&logo=docker&logoColor=white)
