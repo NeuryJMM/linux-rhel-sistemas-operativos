@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 27 · Ansible como controlador de clientes Linux y Windows
+# 26 · Ansible como controlador de clientes Linux y Windows
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-Automatizaci%C3%B3n-f472b6?style=flat-square&logo=ansible&logoColor=white)
