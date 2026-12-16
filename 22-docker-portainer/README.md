@@ -124,7 +124,7 @@ https://127.0.0.1:9443
 
 **1.** En la interfaz, entramos al entorno que se acaba de crear y vamos a **Containers**.
 
-**2.** Seleccionamos el contenedor **Nginx** (el creado en la [práctica 22](../22-docker-nginx)) y hacemos clic en **Stop**.
+**2.** Seleccionamos el contenedor **Nginx** (el creado en la [práctica 21](../21-docker-nginx)) y hacemos clic en **Stop**.
 
 **3.** El contenedor pasa a estado detenido. Para comprobarlo, se puede intentar abrir la página de la práctica anterior (`127.0.0.1:8888`): deja de responder. Con **Start**, se vuelve a iniciar.
 
