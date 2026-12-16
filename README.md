@@ -34,7 +34,6 @@ Cada práctica se documenta con los comandos utilizados, capturas de la terminal
 | 03 | [Redes en Linux](./03-linux-networking) | Configuración y diagnóstico de redes: interfaces, direccionamiento IP, rutas y herramientas de diagnóstico. |
 | 04 | [Almacenamiento y particiones](./04-storage-partitions) | Gestión de discos, particiones, sistemas de archivos y puntos de montaje. |
 | 05 | [Scripting en Bash](./05-bash-scripting) | Automatización de tareas administrativas mediante scripts de Bash. |
-| 06 | [VoIP e IaC](./06-voip-iac) | Configuración de un servicio de VoIP y aprovisionamiento de infraestructura mediante IaC. |
 | 07 | [Endurecimiento de SSH, contraseñas y firewall](./07-ssh-password-firewall-hardening) | Restricción del acceso root por SSH, timeout por inactividad, política de contraseñas, expiración y firewall con firewalld. |
 | 08 | [OpenSCAP: PCI-DSS con OpenSCAP y Nessus](./08-openscap-nessus-pcidss) | Auditoría de cumplimiento PCI-DSS con OpenSCAP/SCAP Workbench, verificación cruzada con Nessus, y remediación automática y manual de vulnerabilidades en RHEL. |
 | 09 | [Administración de tareas con cron y at](./09-task-scheduling-cron-at) | Tareas recurrentes con crontab (sistema y usuario) y tareas de ejecución única con at. |
@@ -58,6 +57,7 @@ Cada práctica se documenta con los comandos utilizados, capturas de la terminal
 | 27 | [Ansible como controlador de clientes Linux y Windows](./27-ansible-controller-windows-linux) | Ansible en RHEL con inventario para un cliente Linux (SSH) y uno Windows (WinRM), y prueba con ping y win_ping. |
 | 28 | [Comandos ad-hoc con Ansible](./28-ansible-adhoc-commands) | Reinicio de un cliente Linux y copia de un archivo en Windows con comandos ad-hoc de Ansible. |
 | 29 | [Playbooks de Ansible: Notepad++ y NGINX](./29-ansible-playbooks) | Playbooks YAML para instalar Notepad++ en Windows y NGINX en Linux desde el nodo de control. |
+| 30 | [Central telefónica IP con Issabel PBX y Linphone](./30-issabel-voip-pbx) | Issabel (Asterisk) en un Droplet de DigitalOcean con Rocky Linux 8, extensiones SIP y llamada con Linphone. |
 
 ---
 
@@ -97,7 +97,7 @@ Los siguientes enlaces permiten acceder directamente a las demostraciones en vid
 | 28 · Comandos ad-hoc con Ansible | [Ver en YouTube](https://www.youtube.com/watch?v=V8wAL_OCT8A&list=PLIJEt4hLYnOUtlnO_OsQ_hoxLPtBdWPQE&index=2) |
 | 29 · Playbooks de Ansible: Notepad++ y NGINX | [Ver en YouTube](https://www.youtube.com/watch?v=KhOo9YQ8RZ0&list=PLIJEt4hLYnOUtlnO_OsQ_hoxLPtBdWPQE) |
 
-Las demostraciones de las prácticas 06 y las demás se agregarán cuando estén disponibles, para las demás demostraciones, se pueden encontrar en la sección correspondiente de este repositorio, debido a que son más de 30 videos.
+Para las demás demostraciones, se pueden encontrar en la sección correspondiente de este repositorio, debido a que son más de 30 videos.
 
 ---
 
@@ -123,7 +123,6 @@ linux-rhel-sistemas-operativos/
 ├── 03-linux-networking/
 ├── 04-storage-partitions/
 ├── 05-bash-scripting/
-├── 06-voip-iac/
 ├── 07-ssh-password-firewall-hardening
 ├── 08-openscap-nessus-pcidss/
 ├── 09-task-scheduling-cron-at/
@@ -147,6 +146,7 @@ linux-rhel-sistemas-operativos/
 ├── 27-ansible-controller-windows-linux/
 ├── 28-ansible-adhoc-commands/
 ├── 29-ansible-playbooks/
+├── 30-issabel-voip-pbx/
 ├── LICENSE
 └── README.md
 ```
