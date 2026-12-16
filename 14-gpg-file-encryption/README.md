@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 15 · Cifrado de archivos con GPG
+# 14 · Cifrado de archivos con GPG
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![GPG](https://img.shields.io/badge/GnuPG-Cifrado%20Sim%C3%A9trico-f472b6?style=flat-square)
