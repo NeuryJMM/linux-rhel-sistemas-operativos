@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 21 · Controlador de dominio Active Directory con Samba
+# 20 · Controlador de dominio Active Directory con Samba
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Samba](https://img.shields.io/badge/Samba%204.16-Active%20Directory%20DC-f472b6?style=flat-square)
