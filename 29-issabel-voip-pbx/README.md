@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 30 · Central telefónica IP con Issabel PBX y Linphone
+# 29 · Central telefónica IP con Issabel PBX y Linphone
 
 ![Rocky Linux](https://img.shields.io/badge/Rocky%20Linux-8-c084fc?style=flat-square&logo=rockylinux&logoColor=white)
 ![Issabel](https://img.shields.io/badge/Issabel-PBX-f472b6?style=flat-square)
