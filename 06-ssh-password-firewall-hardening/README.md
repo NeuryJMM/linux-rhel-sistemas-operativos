@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 07 · Endurecimiento de SSH, contraseñas y firewall en RHEL
+# 06 · Endurecimiento de SSH, contraseñas y firewall en RHEL
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![SSH](https://img.shields.io/badge/SSH-Hardening-f472b6?style=flat-square)
