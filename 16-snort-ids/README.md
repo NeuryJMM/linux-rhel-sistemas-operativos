@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 17 · Detección de intrusos con Snort 3 (IDS)
+# 16 · Detección de intrusos con Snort 3 (IDS)
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Snort](https://img.shields.io/badge/Snort-3-f472b6?style=flat-square)
