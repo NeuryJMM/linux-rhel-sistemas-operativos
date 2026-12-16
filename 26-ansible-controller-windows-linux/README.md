@@ -18,7 +18,7 @@ Preparar el nodo de control, los clientes y el inventario, y comprobar que Ansib
 | Elemento | Valor |
 |---|---|
 | Nodo de control | Servidor RHEL (Red Hat Enterprise Linux) con Ansible |
-| Cliente Linux | VM en DigitalOcean (la creada en la [práctica 26](../26-terraform-digitalocean-droplet)) |
+| Cliente Linux | VM en DigitalOcean (la creada en la [práctica 25](../25-terraform-digitalocean-droplet)) |
 | Cliente Windows | Windows 10, máquina virtual local |
 | Conexión a Linux | SSH con llave pública, usuario `ansible` |
 | Conexión a Windows | WinRM sobre HTTP (puerto `5985`), usuario `ansible` |
@@ -89,7 +89,7 @@ sudo usermod -aG wheel ansible
 ```
 
 > [!IMPORTANT]
-> El grupo `wheel` es el grupo de administradores de **RHEL y derivadas**. En **Ubuntu**, que es la imagen del Droplet de la [práctica 26](../26-terraform-digitalocean-droplet) (`ubuntu-22-04-x64`), ese grupo no existe por defecto: el equivalente se llama `sudo`. Si el comando falla con *"group 'wheel' does not exist"*, se usa `sudo usermod -aG sudo ansible`. En este caso el paso siguiente (permiso de `sudo` mediante `sudoers.d`) ya concede los privilegios, por lo que el grupo no es indispensable.
+> El grupo `wheel` es el grupo de administradores de **RHEL y derivadas**. En **Ubuntu**, que es la imagen del Droplet de la [práctica 25](../25-terraform-digitalocean-droplet) (`ubuntu-22-04-x64`), ese grupo no existe por defecto: el equivalente se llama `sudo`. Si el comando falla con *"group 'wheel' does not exist"*, se usa `sudo usermod -aG sudo ansible`. En este caso el paso siguiente (permiso de `sudo` mediante `sudoers.d`) ya concede los privilegios, por lo que el grupo no es indispensable.
 
 **2.** (Opcional) Permitimos que el usuario `ansible` use `sudo` **sin pedir contraseña**, algo que Ansible necesita para ejecutar tareas con privilegios de forma automática:
 
@@ -269,7 +269,7 @@ El resultado cifrado se pega en el inventario, y al ejecutar los comandos se añ
 
 **3. Elegir un transporte que no exponga la contraseña.** Con `ansible_winrm_transport=ntlm` o `kerberos`, la autenticación suele funcionar sin habilitar Basic ni permitir tráfico sin cifrar, y no es necesario modificar `AllowUnencrypted`.
 
-**4. Cerrar la autenticación por contraseña en SSH** una vez que las llaves funcionan: `PasswordAuthentication no` en `/etc/ssh/sshd_config`, como se hizo en la [práctica 07](../07-ssh-password-firewall-hardening).
+**4. Cerrar la autenticación por contraseña en SSH** una vez que las llaves funcionan: `PasswordAuthentication no` en `/etc/ssh/sshd_config`, como se hizo en la [práctica 06](../06-ssh-password-firewall-hardening).
 
 **5. Limitar `NOPASSWD`.** En vez de `ALL`, se puede restringir `sudo` sin contraseña a los comandos concretos que Ansible necesita.
 
