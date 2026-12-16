@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 24 · Despliegue de WordPress con Docker Compose
+# 23 · Despliegue de WordPress con Docker Compose
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-v2-f472b6?style=flat-square&logo=docker&logoColor=white)
