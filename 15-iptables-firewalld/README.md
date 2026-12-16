@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 16 · Control de tráfico con iptables y firewalld
+# 15 · Control de tráfico con iptables y firewalld
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![iptables](https://img.shields.io/badge/iptables-Filtrado%20de%20paquetes-f472b6?style=flat-square)
