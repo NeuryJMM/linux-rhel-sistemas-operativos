@@ -6,7 +6,7 @@
 ![Linux](https://img.shields.io/badge/LINUX-TERMINAL-f472b6?style=flat-square&logo=linux&logoColor=white)
 ![Bash](https://img.shields.io/badge/BASH-SCRIPTING-60a5fa?style=flat-square&logo=gnubash&logoColor=white)
 ![Infrastructure](https://img.shields.io/badge/SYSTEMS-ADMINISTRATION-8b5cf6?style=flat-square)
-![Estado](https://img.shields.io/badge/ESTADO-EN%20PROGRESO-fbbf24?style=flat-square)
+![Estado](https://img.shields.io/badge/ESTADO-%20COMPLETADO-fbbf24?style=flat-square)
 
 </div>
 
