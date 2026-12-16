@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 29 · Playbooks de Ansible: Notepad++ en Windows y NGINX en Linux
+# 28 · Playbooks de Ansible: Notepad++ en Windows y NGINX en Linux
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-Playbooks-f472b6?style=flat-square&logo=ansible&logoColor=white)
