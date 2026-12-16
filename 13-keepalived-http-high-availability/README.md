@@ -1,6 +1,6 @@
 [← Volver al laboratorio](../README.md)
 
-# 14 · Clúster de alta disponibilidad HTTP con keepalived
+# 13 · Clúster de alta disponibilidad HTTP con keepalived
 
 ![RHEL](https://img.shields.io/badge/Red%20Hat-RHEL-c084fc?style=flat-square&logo=redhat&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-httpd-f472b6?style=flat-square)
