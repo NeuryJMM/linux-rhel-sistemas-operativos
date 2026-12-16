@@ -14,14 +14,14 @@ Uso de **comandos ad-hoc** de Ansible desde el nodo de control para ejecutar tar
 
 ## Objetivo
 
-Aprender la sintaxis de los comandos ad-hoc y comprobar su efecto sobre un cliente Linux y uno Windows, ya configurados en la [práctica 27](../27-ansible-controller-windows-linux).
+Aprender la sintaxis de los comandos ad-hoc y comprobar su efecto sobre un cliente Linux y uno Windows, ya configurados en la [práctica 26](../26-ansible-controller-windows-linux).
 
 ## Entorno
 
 | Elemento | Valor |
 |---|---|
 | Nodo de control | Servidor RHEL con Ansible |
-| Requisito previo | Inventario con los grupos `linux` y `win` y conectividad probada ([práctica 27](../27-ansible-controller-windows-linux)) |
+| Requisito previo | Inventario con los grupos `linux` y `win` y conectividad probada ([práctica 26](../26-ansible-controller-windows-linux)) |
 | Cliente Linux | Grupo `linux` (VM en DigitalOcean) |
 | Cliente Windows | Grupo `win` (Windows 10) |
 
@@ -143,7 +143,7 @@ Esta práctica cuenta con una demostración en video donde se muestra el proceso
 
 | Problema | Causa probable | Solución |
 |---|---|---|
-| `UNREACHABLE` al ejecutar cualquier comando | El cliente no responde o la conexión no está configurada | Repetir las pruebas de la [práctica 27](../27-ansible-controller-windows-linux): `ansible linux -m ping` y `ansible win -m win_ping` |
+| `UNREACHABLE` al ejecutar cualquier comando | El cliente no responde o la conexión no está configurada | Repetir las pruebas de la [práctica 26](../26-ansible-controller-windows-linux): `ansible linux -m ping` y `ansible win -m win_ping` |
 | `reboot` falla con *Timed out waiting for last boot time check* | El equipo tarda más de lo previsto en volver a arrancar | Aumentar el plazo con `-a "reboot_timeout=900"` |
 | `reboot` informa de un error de privilegios | Falta `-b`, o el usuario no tiene `sudo` sin contraseña | Añadir `-b` y revisar `NOPASSWD` en `/etc/sudoers.d/ansible` |
 | `win_copy` responde que no encuentra el origen | El archivo no existe en esa ruta del Windows, o con `remote_src=yes` se esperaba que lo tomara del servidor | Verificar la ruta y que el archivo esté en el equipo remoto |
